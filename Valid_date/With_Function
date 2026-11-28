@@ -1,0 +1,30 @@
+date = int(input("Enter a date "))
+month = int(input("Enter a month "))
+year = int(input("Enter a year "))
+
+
+d31 = [1 , 3 , 5 , 7 , 8 , 10  , 12]
+d30 = [4, 6, 9, 11]
+
+
+def valid_date(date , last_date):
+    if date <= last_date:
+        return "Valid Date"
+    return "Invalid Date"
+
+
+if year>0:
+    if month == 2 :
+        if ( year%4==0 and year%100 ) or year % 400 == 0 :
+            print(valid_date(date , 29 ))
+        else:
+            print(valid_date(date , 28 ))
+
+    elif month in d31 :
+        print(valid_date(date , 31 ))
+    elif month in d30:
+        print(valid_date(date , 30 ))
+    else:
+        print("Invalid")
+else:
+    print("Invalid ")
