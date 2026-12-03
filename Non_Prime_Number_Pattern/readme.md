@@ -24,11 +24,13 @@ INPUT 5
 
 Output:
 
+```
 1
 6       4
-8       9     10
+8       9       10
 16     15     14     12
 18     20     21     22      24
+```
 
 2. Approach
 
@@ -73,6 +75,7 @@ while count < i:
 Each row must contain a specific number of non-prime values.
 
 For example:
+
 
 * Row 1 contains 1 number.
 * Row 2 contains 2 numbers.
