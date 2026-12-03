@@ -1,11 +1,15 @@
 Non-Prime Number Pattern in Python
 
-
+```
 1
 6       4
 8       9       10
 16     15     14     12
 18     20     21     22      24
+
+```
+
+
 
 
 1. Problem Statement
