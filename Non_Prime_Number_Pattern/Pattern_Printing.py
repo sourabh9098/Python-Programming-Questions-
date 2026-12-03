@@ -13,15 +13,22 @@ def isprime(num ):
 n = int(input("Enrer a number :- "))
 
 num = 1
+
+# Outer loop controls the number of rows
 for i in range(1 , n+1):
     temp = ""
     count  = 0
+
+    # Continue until the required non-prime numbers are found
     while count< i :
         if not (isprime(num)) :
             count += 1
+            # Odd rows: Add numbers at the end
             if i%2:
                 temp += " " + str(num)
+            # Even rows: Add numbers at the beginning
             else:
                 temp = " " + str(num) + temp
         num+=1
+    # Print the completed row
     print( temp )
