@@ -1,3 +1,5 @@
+# Chess board printing
+
 b = "⬛"
 w = "⬜"
 n = 8
