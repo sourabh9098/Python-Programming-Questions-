@@ -1,11 +1,11 @@
 ##  *  Pattern left triangle
 
-## Enter a number :- 5
-##  * 
-##  *  * 
-##  *  *  * 
-##  *  *  *  * 
-##  *  *  *  *  * 
+# Enter a number :- 5
+# * 
+# *  * 
+# *  *  * 
+# *  *  *  * 
+# *  *  *  *  * 
 
 n = int(input("Enter a number :- "))
 
