@@ -8,18 +8,12 @@ a substring is a continuous sequence of characters from a string
 
 **Example:**
 
-Input:-
-```
-test4 = "hello this is python"
-```
-Output:
-```
-is python
-```
+Input:- "hello this is python"
+Output: is python
 
 ## Approach
 
-In this approach , we use a dictionary to store each character and its latest index value
+In this approach  we use a dictionary to store each character and its latest index value
 
 1. Create an empty string `l_subs` to store the longest string
 2. Initialize two pointers, `i` and `j`, to maintain a window
@@ -30,14 +24,11 @@ In this approach , we use a dictionary to store each character and its latest in
 7. Compare the current window length with the longest substring length.
 8. Update `l_subs` if the current window is longest substring
 
-## Python Code
-
-```python #Test cases
+Test cases :- 
 test1 = "abbcdecab"
 test2 = "hello python"
 test3 = "check longest non repeating string"
 test4 = "hello this is python"
-
 
 
 ## Code Explanation
@@ -54,17 +45,17 @@ test4 = "hello this is python"
 
 **1. Sliding Window**
 
-A sliding window is a technique where two pointers represent a section of a string.
+A sliding window is a technique where two pointers represent a section of a string
 
-- `i` represents the starting position.
-- `j` represents the ending position.
-- The window moves forward while checking for duplicate characters.
+- `i` represents the starting position
+- `j` represents the ending position
+- The window moves forward while checking for duplicate character .
 
 **2. Dictionary**
 
-The dictionary stores each character and its latest index.
+The dictionary stores each character and it latest index
 
-For example:
+For example:-
 
 ```python
 d = {
@@ -74,7 +65,7 @@ d = {
 }
 ```
 
-If a character appears again, its latest index is updated.
+If a character appears again , its latest index is updated
 
 **3. String Slicing**
 
