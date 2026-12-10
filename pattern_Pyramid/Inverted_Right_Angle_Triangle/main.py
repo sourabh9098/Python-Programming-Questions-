@@ -11,7 +11,7 @@
 n = int(input("Enter a number :- "))
 
 for i in range( n ):
-    
+
     # Print increasing spaces
     for j in range( i ):
         print("  " , end = '')
