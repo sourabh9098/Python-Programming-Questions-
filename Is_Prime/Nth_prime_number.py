@@ -26,4 +26,4 @@ while count < n :
         count+=1
         print("Prime Number :- " , val)
     # go to check next number
-    val+=1 
+    val+=1
