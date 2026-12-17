@@ -3,10 +3,8 @@ a = [ 10 , 20 , 30 , 40, 42 , 45 , 50 ,58, 60 , 62 , 65 , 67 , 69, 70 , 80 , 90 
 target = 200
 target = 145
 target = -10
-# target = 60
-start = 0 
-middle = len(a)//2
-end = len(a)-1
+target = 60
+
 
 def binary_search(a , target ):
     start = 0 
@@ -24,13 +22,13 @@ def binary_search(a , target ):
             return "Element found at index :- " , middle , a[middle]
 
         elif target < a[middle] :
-            end = middle
+            end = middle - 1
 
         elif target > a[ middle ] :
-            start = middle
+            start = middle + 1
 
         middle = (start + end) // 2
     return "Not found"
 
 
-print(binary_search(a , 100))
+print(binary_search(a , 145))
