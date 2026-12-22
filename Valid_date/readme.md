@@ -39,4 +39,4 @@ The program should consider
 - **Functions:** Used to validate the date.
 - **Conditional Statements:** Used to check different month conditions.
 - **Modulus Operator (%):** Used to identify leap years.
-- **Membership Operator (`in`):** Checks whether a month exists in a particular list.
+- **Membership Operator ( in ) -  Checks whether a month exists in a particular list
