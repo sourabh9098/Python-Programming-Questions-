@@ -6,7 +6,7 @@ Write a Python program to find the index of a target element in a sorted list us
 
 **Binary Search** is a searching algorithm that repeatedly divides a sorted list into two halves to find the required element
 
-**Example:**
+Example
 
 Input:
 ```python
